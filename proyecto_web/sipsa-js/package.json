@@ -1,0 +1,20 @@
+{
+  "name": "sipsa",
+  "version": "1.0.0",
+  "description": "sipsa.js",
+  "license": "MIT",
+  "author": "harold",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

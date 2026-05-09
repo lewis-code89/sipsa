@@ -1,0 +1,115 @@
+.carrusel{
+    width: 63%;
+    padding: 0.8rem;
+    border-radius: 0.8rem;
+    background: #feeac9;
+    align-items: center;
+    margin: 1.8rem auto;
+    box-shadow: 0 10px 25px rgba(122, 71, 42, 0.8);
+}
+.carrusel img{
+    width:100%;
+    height:50vh;
+    object-fit:contain;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    filter: invert(1);
+    height: 3rem;
+    width: 3rem;
+}
+.carousel-indicators button{
+    background-color: black !important;
+    height: 0.6rem !important;
+    width: 0.6rem !important;
+}
+.alert{
+    margin: 0;
+    display: flex;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+.titulo_alert{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size:2rem;
+}
+.titulo_alert h3{
+    font-size: 2rem;
+    font-weight: bold;
+}
+.tarjeta_alert{
+    width: 100%;
+    padding: 1.5rem;
+    background-color: #7a472a;
+    width: 100%;
+    color: #feeac9;
+    border-radius: 0.8rem;
+    font-size: 1.2rem;
+    text-align: justify;
+}
+.contenedor-cards{
+    margin: 2rem;
+}
+.noticias{
+    width:85%;
+    margin:auto;
+}
+.contenedor-cards{
+    display:flex;
+    justify-content:space-around;
+    gap:2rem;
+    flex-wrap:wrap;
+}
+.card{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #36281d;
+    width: 100%;
+    max-width: 25rem;
+    border-radius:10px;
+    box-shadow: 0 10px 25px rgba(122, 71, 42, 0.8);
+    background-color: #feeac9;
+    box-sizing: border-box;
+    height: auto;
+    object-fit: cover;
+}
+.card-body{
+    display: flex;
+    flex-direction: column;
+}
+.card-body .btn{
+    margin-top: auto;
+}
+.card-title{
+    font-weight: bold;
+}
+.card-img-top{
+    height: 10rem;
+    object-fit: cover;
+}
+.card .btn{
+    background-color: #7a472a;
+    border: none;
+    color: #feeac9;
+    font-weight: bold;
+    transition: 0.5s;
+}
+.card .btn:hover{
+    background-color: #af6d3b;
+}
+.carousel-item{
+    transition: transform 1.2s ease-in-out;
+}
+@media (max-width: 768px){
+    .carrusel img{
+        height:35vh;
+    }
+}
+@media (max-width: 480px){
+    .carrusel img{
+        height:35vh;
+    }
+}
+
